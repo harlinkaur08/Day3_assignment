@@ -1,0 +1,21 @@
+# Day 3 - Task 3 – Storage Speed Proof
+
+**Laptop: Dell G15 5511  
+**Business Name: Shree Kirana Stores  
+**Storage Model: SK hynix BC711 NVMe 512GB  
+**Storage Type: NVMe SSD
+
+## Test Details
+
+- Test File Size: 1 GB (1024 MB)
+- Copy Time: 0.8407 seconds
+- Calculated Copy Speed: Approximately 1218 MB/s
+
+## Calculation
+
+Copy Speed = File Size / Time Taken
+
+= 1024 MB / 0.8407 seconds
+
+= Approximately 1218 MB/s
+

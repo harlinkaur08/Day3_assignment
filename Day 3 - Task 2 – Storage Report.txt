@@ -1,0 +1,22 @@
+Day 3 - Task 2 – Storage Report
+
+Laptop: Dell G15 5511
+Business Name: Shree Kirana Stores
+Computer Role: Billing PC
+
+
+
+Storage Drive Details
+
+Drive Model - SK hynix BC711 NVMe 512GB
+
+Capacity - 512 GB
+
+Type - SSD
+
+Interface - NVMe
+
+Health Status - Healthy
+
+
+

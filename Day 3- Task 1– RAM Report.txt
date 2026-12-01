@@ -1,0 +1,43 @@
+Day 3- Task 1– RAM Report
+
+Fictional Business Name: Shree Kirana Stores
+Business Type: Three-Branch Kirana Chain
+Computer Role: Billing PC
+Laptop: Dell G15 5511
+
+RAM Module Details
+
+RAM Module 1
+
+Size - 4 GB
+
+DDR Generation - DDR4
+
+Rated Speed - 3200 MHz
+
+Slot Label - DIMM A
+
+
+RAM Module 2
+
+Size - 4 GB
+
+DDR Generation - DDR4
+
+Rated Speed - 3200 MHz
+
+Slot Label - DIMM B
+
+
+
+RAM Summary
+
+Total RAM: 8 GB
+
+RAM Slots Used: 2
+
+Total RAM Slots: 2
+
+Slots Used Out of Total: 2/2
+
+

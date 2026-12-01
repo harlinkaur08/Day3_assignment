@@ -1,0 +1,34 @@
+# Day 3 - Task 4 – RAM Pressure Proof
+
+**Laptop: Dell G15 5511  
+**Business Name: Shree Kirana Stores  
+**Computer Role: Billing PC
+
+## RAM Details
+
+- Total RAM: 8 GB
+- RAM Type: DDR4
+- RAM Speed: 3200 MHz
+
+## Test 1: Idle RAM Readings
+
+Available Memory (MB): 1431, 1355, 1439, 1439, 1438
+
+Pages/sec: 0, 12285.43, 2277.99, 0.50, 0
+
+Approximate RAM Usage: 82–83%
+
+## Test 2: RAM Readings With Browser Tabs Open
+
+Available Memory (MB): 1293, 1297, 1311, 1312, 1333
+
+Pages/sec: 0, 164.04, 5.99, 0.50, 362.19
+
+Approximate RAM Usage: 84%
+
+## Comparison
+
+- Idle RAM usage: Approximately 82–83%
+- Browser usage: Approximately 84%
+- RAM usage increased slightly when browser tabs were open.
+
